@@ -1,0 +1,1 @@
+Every function is do_thing, do_thing2, or do_thing_final, and the only test is test_it_works_maybe, the scheme of an author who quit verbs and numbered his surrender.
